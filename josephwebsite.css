@@ -1,0 +1,8 @@
+#img-cathedral-link {
+  display: none;
+} 
+
+#cathedral-link: hover + #img-cathedral-link {
+  display: block;
+}
+
